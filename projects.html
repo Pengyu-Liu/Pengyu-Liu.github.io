@@ -10,6 +10,38 @@
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
+		<style>
+			.research-project + .research-project {
+				border-top: 1px solid #ddd;
+				padding-top: 2rem;
+			}
+			.research-project-content {
+				display: grid;
+				grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+				gap: 1.5rem;
+				align-items: start;
+			}
+			.research-project figure {
+				margin: 0;
+			}
+			.research-project img {
+				display: block;
+				width: 100%;
+				height: auto;
+				max-height: 37rem;
+				object-fit: contain;
+			}
+			.research-project figcaption {
+				margin-top: 0.5rem;
+				font-size: 0.85em;
+			}
+			@media (max-width: 736px) {
+				.research-project-content {
+					grid-template-columns: minmax(0, 1fr);
+					gap: 0.5rem;
+				}
+			}
+		</style>
 	</head>
 	<body>
 		<div id="page-wrapper">
@@ -42,54 +74,85 @@
 						<div class="row main-row">
 							<div class="col-12">
 
-								<section>
-									<h2> A photometry and multiplicity study of young brown dwarfs in the Taurus star formation region with HST </h2>
-									<p> I am conducting a direct imaging survey of young brown dwarfs in the Taurus star formation region. The data were taken with HST.
-									    I am detecting potential companions of these objects.
-										
-									</p>
-
-						                <section>
-									
-								<section>
-									<h2>An extremely wide-orbit exoplanet candidate imaged around two enigmatic stars</h2>
-									<p>I detected a low-mass planet candidate (3-5 Mj) located more than 760 au from its central stars. 
-									The central star was resolved to be a closely separated binary. This work was submitted. More details in the future.
-									</p>
-
+								<section class="research-project" id="fornax" aria-labelledby="fornax-title">
+									<h2 id="fornax-title">Direct imaging in the Fornax–Horologium association</h2>
+									<div class="research-project-content">
+										<div>
+											<p>How does a dissolving star cluster shape its population of low-mass companions? We used VLT/SPHERE to search for companions around 49 stars in the young, nearby Fornax–Horologium association. In its central cluster, we imaged HD 24121B, a companion with an estimated mass of 74.9 ± 7.5 Jupiter masses. At an age of 30–40 million years, it provides a benchmark for testing evolutionary models at the boundary between brown dwarfs and low-mass stars.</p>
+											<p><a href="https://doi.org/10.1051/0004-6361/202554143">Liu et al. (2025, A&amp;A)</a></p>
+										</div>
+										<figure>
+											<a href="images/projects/fornax.webp">
+												<img src="images/projects/fornax.webp" alt="Coronagraphic image showing HD 24121B beside its host star" loading="lazy" />
+											</a>
+											<figcaption>HD 24121B appears below and to the left of its host star (Fig. 1).</figcaption>
+										</figure>
+									</div>
 								</section>
 
-								<section>
-									<h2>Weather on brown dwarfs - a near-infrared variability survey of young planetary-mass objects</h2>
-									<p>Variability is common in brown dwarfs. As they rotate, inhomogeneous atmospheric structures can be probed by variability monitoring.
-									   Young brown dwarfs share similar mass, temperature and age with direct-imaged exoplanets. 
-									   These free-floating planetary-mass objects are exoplanet analogues. Decade-long observations have revealed that brown dwarfs have complicated atmospheric structures possibly due to clouds, hotspots, and chemical-thermo instability.
-									   It has been found that young L-dwarfs are more likely to be variable than field L dwarfs which is attributed to lower surface gravity.
-									   To complete the statistical study on the effects of surface gravity on the variability of brown dwarfs from L to T spectral types, I conducted the first near-infrared variability survey of 18 young planetary-mass objects with spectral types from L5 to T8.
-									   I detected four new variables and two variable candidates. 
-									   Combining previous variability surveys of field and young L and T objects, I find that young objects tend to be more variable than field objects.
-									   I constrained the variability rate of young T dwarfs for the first time and found that young T dwarfs are also more likely to be variable than field T dwarfs.
-									   Both field and young samples have higher variability rates at the L/T transition than outside the L/T transition.
-									   This work supports the critical role of surface gravity on the atmospheric structures of brown dwarfs and planetary-mass objects.
-									   This work was published in <a href="https://ui.adsabs.harvard.edu/abs/2024MNRAS.527.6624L/abstract" target="_blank">Liu et al.2024</a>.
-										
-									</p>
+								<section class="research-project" id="taurus" aria-labelledby="taurus-title">
+									<h2 id="taurus-title">Multiplicity of brown dwarfs and planetary-mass objects in Taurus</h2>
+									<div class="research-project-content">
+										<div>
+											<p>How often do young brown dwarfs and planetary-mass objects have companions? We used the Hubble Space Telescope to survey 26 objects in Taurus with estimated masses of 6–37 Jupiter masses. We combined near-infrared colors with point-spread-function fitting to search for companions and tested our sensitivity by injecting artificial sources. With no candidates detected beyond 30 au, we placed a 68% upper limit of 6.5% on the binary fraction for separations of 30–7,000 au and companion-to-primary mass ratios of 0.1–1.</p>
+											<p><a href="https://doi.org/10.1093/mnras/stag2058">Liu et al. (2026, MNRAS)</a></p>
+										</div>
+										<figure>
+											<a href="images/projects/taurus.webp">
+												<img src="images/projects/taurus.webp" alt="Dust extinction map of Taurus marking the survey targets" loading="lazy" />
+											</a>
+											<figcaption>Survey targets across the Taurus star-forming region (Fig. 1).</figcaption>
+										</figure>
+									</div>
 								</section>
 
-								<section>
-									<h2>TRAP for vAPP - Applying a temporal systematics model to vector Apodizing Phase Plate coronagraphic data</h2>
-									<p>The vector Apodizing Phase Plate (vAPP) is a pupil-plane coronagraph that produces a dark hole with a certain shape in its point spread function (PSF).
-									   The unconventional and non-axisymmetrical PSF arising from the phase modification applied by this coronagraph presents a special challenge to post-processing techniques.
-									   To develop algorithms for the vAPP coronagraphic data, I implemented a temporal systematics model, TRAP (Samland et al.2021).
-									   I applied the TRAP algorithm to two types of vAPP datasets, gvAPP180 which produces two complementary PSFs with two 180-degree dark holes and dgvAPP360 which produces one PSF with a 360-degree dark hole.
-									   The property of TRAP using non-local reference pixels combined with the two PSFs of gvAPP180 produces plenty of freedom to select reference pixels to build the noise model. 
-									   I found that the systematic noise between the two D-shaped PSFs is not as temporally associated as expected. 
-									   Conversely, a significant number of systematic noise sources are shared by the dark hole and the bright side in the same PSF. 
-									   We should choose reference pixels from the same PSF when reducing the dgvAPP360 dataset or the gvAPP180 dataset with TRAP. In these datasets, TRAP achieves results consistent with previous best detections, with an improvement of 43% for companion detection in the gvAPP180 dataset compared to cADI.
-									   This work was published in <a href="https://ui.adsabs.harvard.edu/abs/2023A%26A...674A.115L/abstract" target="_blank">Liu et al.2023</a>.
-									</p>
+								<section class="research-project" id="candidate" aria-labelledby="candidate-title">
+									<h2 id="candidate-title">A planetary-mass candidate at a wide separation</h2>
+									<div class="research-project-content">
+										<div>
+											<p>The Young Suns Exoplanet Survey revealed a faint source 730 ± 10 au in projected separation from the primary star of 2M1006. Across six imaging epochs, the candidate showed motion comparable to that of the primary. The central source is a resolved binary, and several measurements point to another unresolved star, leaving the system’s center of mass uncertain and the candidate’s association unconfirmed. If bound, its estimated mass of 3–5 Jupiter masses and unusually wide separation would make it a test case for gas giant formation.</p>
+											<p><a href="https://doi.org/10.1051/0004-6361/202449582">Liu et al. (2025, A&amp;A)</a></p>
+										</div>
+										<figure>
+											<a href="images/projects/candidate.webp">
+												<img src="images/projects/candidate.webp" alt="Near-infrared discovery image showing the central binary and the distant candidate" loading="lazy" />
+											</a>
+											<figcaption>The central binary and the candidate in the discovery image (Fig. 1).</figcaption>
+										</figure>
+									</div>
 								</section>
 
+								<section class="research-project" id="trap" aria-labelledby="trap-title">
+									<h2 id="trap-title">TRAP4vAPP: An algorithm for coronagraphic imaging</h2>
+									<div class="research-project-content">
+										<div>
+											<p>The vector Apodizing Phase Plate (vAPP) coronagraph suppresses starlight in a dark region of the image, where faint companions can be detected. We adapted Temporal Reference Analysis of Planets (TRAP) to model how residual starlight varies over time in two vAPP designs. Using reference pixels from the same stellar image gave the best results. In the gvAPP180 observations of HR 2562, TRAP improved the companion’s detection signal-to-noise ratio by 43% compared with classical angular differential imaging.</p>
+											<p><a href="https://doi.org/10.1051/0004-6361/202245333">Liu et al. (2023, A&amp;A)</a></p>
+										</div>
+										<figure>
+											<a href="images/projects/trap.webp">
+												<img src="images/projects/trap.webp" alt="Side-by-side detection maps of HR 2562 B from cADI and TRAP" loading="lazy" />
+											</a>
+											<figcaption>Detection maps for HR 2562 B with cADI and TRAP (Fig. 8).</figcaption>
+										</figure>
+									</div>
+								</section>
+
+								<section class="research-project" id="variability" aria-labelledby="variability-title">
+									<h2 id="variability-title">Variability of young planetary-mass objects</h2>
+									<div class="research-project-content">
+										<div>
+											<p>As young planetary-mass objects rotate, uneven clouds or other atmospheric features can change their observed brightness. Using the New Technology Telescope, we monitored 18 objects from spectral types L5 to T8 in the near-infrared and found four new variables and two candidates. Combining this survey with earlier work, we estimated a variability rate of 56% for young T dwarfs and 25% for field T dwarfs over the amplitude and period ranges studied. The comparison suggests that surface gravity helps shape the atmospheric structure of these objects.</p>
+											<p><a href="https://doi.org/10.1093/mnras/stad3502">Liu et al. (2024, MNRAS)</a></p>
+										</div>
+										<figure>
+											<a href="images/projects/variability.webp">
+												<img src="images/projects/variability.webp" alt="Near-infrared light curves and variability analysis for J0819−0335" loading="lazy" />
+											</a>
+											<figcaption>Light curves and variability analysis for J0819−0335 (Fig. 4).</figcaption>
+										</figure>
+									</div>
+								</section>
 
 							</div>
 						</div>
